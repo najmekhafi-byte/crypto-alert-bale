@@ -519,7 +519,7 @@
       "symbol": "BNBUSDT",
       "direction": "above",
       "price": 570.0,
-      "triggered": false,
+      "triggered": true,
       "note": ""
     }
   },
