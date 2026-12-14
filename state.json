@@ -521,10 +521,17 @@
       "price": 570.0,
       "triggered": true,
       "note": ""
+    },
+    "ADAUSDT_below_0.06": {
+      "symbol": "ADAUSDT",
+      "direction": "below",
+      "price": 0.06,
+      "triggered": false,
+      "note": "time mahane baraye bolandmodat"
     }
   },
   "mode": null,
-  "last_update_id": 181,
+  "last_update_id": 183,
   "delete_order": [],
   "favorites": [
     "BTCUSDT",
