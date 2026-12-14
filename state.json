@@ -452,20 +452,6 @@
       "triggered": true,
       "note": ""
     },
-    "ADAUSDT_above_0.2639": {
-      "symbol": "ADAUSDT",
-      "direction": "above",
-      "price": 0.2639,
-      "triggered": false,
-      "note": ""
-    },
-    "LTCUSDT_above_66.23": {
-      "symbol": "LTCUSDT",
-      "direction": "above",
-      "price": 66.23,
-      "triggered": false,
-      "note": ""
-    },
     "NEARUSDT_above_5.79": {
       "symbol": "NEARUSDT",
       "direction": "above",
@@ -508,13 +494,6 @@
       "triggered": true,
       "note": ""
     },
-    "ADAUSDT_above_0.154": {
-      "symbol": "ADAUSDT",
-      "direction": "above",
-      "price": 0.154,
-      "triggered": false,
-      "note": ""
-    },
     "BNBUSDT_above_570": {
       "symbol": "BNBUSDT",
       "direction": "above",
@@ -530,14 +509,9 @@
       "note": "time mahane baraye bolandmodat"
     }
   },
-  "mode": "awaiting_delete",
-  "last_update_id": 184,
-  "delete_order": [
-    "ADAUSDT_above_0.2639",
-    "LTCUSDT_above_66.23",
-    "ADAUSDT_above_0.154",
-    "ADAUSDT_below_0.06"
-  ],
+  "mode": null,
+  "last_update_id": 185,
+  "delete_order": [],
   "favorites": [
     "BTCUSDT",
     "ETHUSDT",
