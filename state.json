@@ -530,9 +530,14 @@
       "note": "time mahane baraye bolandmodat"
     }
   },
-  "mode": null,
-  "last_update_id": 183,
-  "delete_order": [],
+  "mode": "awaiting_delete",
+  "last_update_id": 184,
+  "delete_order": [
+    "ADAUSDT_above_0.2639",
+    "LTCUSDT_above_66.23",
+    "ADAUSDT_above_0.154",
+    "ADAUSDT_below_0.06"
+  ],
   "favorites": [
     "BTCUSDT",
     "ETHUSDT",
