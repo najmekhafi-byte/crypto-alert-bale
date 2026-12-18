@@ -516,8 +516,8 @@
       "note": ""
     }
   },
-  "mode": "awaiting_delete_all",
-  "last_update_id": 188,
+  "mode": null,
+  "last_update_id": 189,
   "delete_order": [],
   "favorites": [
     "BTCUSDT",
