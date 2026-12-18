@@ -507,10 +507,17 @@
       "price": 0.06,
       "triggered": false,
       "note": "time mahane baraye bolandmodat"
+    },
+    "XAUUSDT_above_3660": {
+      "symbol": "XAUUSDT",
+      "direction": "above",
+      "price": 3660.0,
+      "triggered": false,
+      "note": ""
     }
   },
   "mode": null,
-  "last_update_id": 185,
+  "last_update_id": 186,
   "delete_order": [],
   "favorites": [
     "BTCUSDT",
