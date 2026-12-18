@@ -533,7 +533,7 @@
       "symbol": "BTCUSDT",
       "direction": "above",
       "price": 45100.0,
-      "triggered": false,
+      "triggered": true,
       "note": ""
     }
   },
