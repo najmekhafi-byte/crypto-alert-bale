@@ -514,10 +514,17 @@
       "price": 3660.0,
       "triggered": false,
       "note": ""
+    },
+    "BTCUSDT_below_43700": {
+      "symbol": "BTCUSDT",
+      "direction": "below",
+      "price": 43700.0,
+      "triggered": false,
+      "note": ""
     }
   },
   "mode": null,
-  "last_update_id": 189,
+  "last_update_id": 190,
   "delete_order": [],
   "favorites": [
     "BTCUSDT",
