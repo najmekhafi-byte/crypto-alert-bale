@@ -526,7 +526,7 @@
       "symbol": "BTCUSDT",
       "direction": "above",
       "price": 46100.0,
-      "triggered": false,
+      "triggered": true,
       "note": ""
     },
     "BTCUSDT_above_45100": {
