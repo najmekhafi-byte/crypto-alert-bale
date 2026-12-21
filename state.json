@@ -512,7 +512,7 @@
       "symbol": "XAUUSDT",
       "direction": "above",
       "price": 3660.0,
-      "triggered": false,
+      "triggered": true,
       "note": ""
     },
     "BTCUSDT_below_43700": {
